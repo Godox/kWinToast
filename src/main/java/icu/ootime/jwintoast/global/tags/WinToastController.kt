@@ -1,7 +1,7 @@
-package icu.ootime.jwintoast.global.tags
+package fr.godox.kwintoast.global.tags
 
-import icu.ootime.jwintoast.*
-import icu.ootime.jwintoast.NotificationManager.winToast
+import fr.godox.kwintoast.*
+import fr.godox.kwintoast.NotificationManager.winToast
 import org.bytedeco.javacpp.CharPointer
 import org.bytedeco.javacpp.IntPointer
 

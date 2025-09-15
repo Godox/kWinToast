@@ -1,8 +1,8 @@
-package icu.ootime.jwintoast.global.tags
+package fr.godox.kwintoast.global.tags
 
 import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlProperty
 import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlRootElement
-import icu.ootime.jwintoast.global.PointerBinding
+import fr.godox.kwintoast.global.PointerBinding
 
 @JacksonXmlRootElement(localName = "progress")
 class WinNotifProgressBar : IWinToastElement() {

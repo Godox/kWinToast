@@ -1,6 +1,6 @@
-package icu.ootime.jwintoast
+package fr.godox.kwintoast.binding
 
-import icu.ootime.jwintoast.presets.WinToastLib
+import fr.godox.kwintoast.binding.presets.WinToastLib
 import org.bytedeco.javacpp.CharPointer
 import org.bytedeco.javacpp.Loader
 import org.bytedeco.javacpp.Pointer

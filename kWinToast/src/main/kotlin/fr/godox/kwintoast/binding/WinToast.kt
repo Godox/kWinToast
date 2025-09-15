@@ -1,6 +1,6 @@
-package icu.ootime.jwintoast
+package fr.godox.kwintoast.binding
 
-import icu.ootime.jwintoast.presets.WinToastLib
+import fr.godox.kwintoast.binding.presets.WinToastLib
 import org.bytedeco.javacpp.CharPointer
 import org.bytedeco.javacpp.IntPointer
 import org.bytedeco.javacpp.Loader
@@ -25,6 +25,7 @@ class WinToast : Pointer() {
     external fun setAppName(@Const @StdWString name: CharPointer?)
     external fun setAppTag(@Const @StdWString tagname: CharPointer?)
     external fun setAppGroup(@Const @StdWString groupname: CharPointer?)
+
     @Cast("::NotificationUpdateResult")
     external fun update(
         @ByRef hStringMap: HStringMap?,

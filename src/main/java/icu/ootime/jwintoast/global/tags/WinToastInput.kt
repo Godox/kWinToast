@@ -1,6 +1,6 @@
-package icu.ootime.jwintoast.global.tags
+package fr.godox.kwintoast.global.tags
 
-import icu.ootime.jwintoast.global.PointerBinding
+import fr.godox.kwintoast.global.PointerBinding
 
 class WinToastInput(override val id: String) : IWinToastElement {
 

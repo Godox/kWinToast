@@ -1,4 +1,4 @@
-package icu.ootime.jwintoast.global.tags
+package fr.godox.kwintoast.global.tags
 
 interface IWinToastElement {
 

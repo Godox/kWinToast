@@ -1,3 +1,3 @@
-package icu.ootime.jwintoast.global
+package fr.godox.kwintoast.global
 
 annotation class XmlTag(val tagName : String)

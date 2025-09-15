@@ -1,4 +1,4 @@
-package icu.ootime.jwintoast.presets
+package fr.godox.kwintoast.presets
 
 import org.bytedeco.javacpp.annotation.*
 import org.bytedeco.javacpp.tools.Info

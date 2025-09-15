@@ -1,9 +1,9 @@
-package icu.ootime.jwintoast.global
+package fr.godox.kwintoast.global
 
-import icu.ootime.jwintoast.HString
-import icu.ootime.jwintoast.HStringMap
-import icu.ootime.jwintoast.NotificationManager.winToast
-import icu.ootime.jwintoast.global.tags.IWinToastElement
+import fr.godox.kwintoast.HString
+import fr.godox.kwintoast.HStringMap
+import fr.godox.kwintoast.NotificationManager.winToast
+import fr.godox.kwintoast.global.tags.IWinToastElement
 import org.bytedeco.javacpp.CharPointer
 import org.bytedeco.javacpp.IntPointer
 import kotlin.reflect.KProperty
